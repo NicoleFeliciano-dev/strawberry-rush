@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://k6day78uroxe"]
+
+[ext_resource type="Script" uid="uid://bdwmesoy8cfb0" path="res://scripts/mouse_particulas.gd" id="1_qrucw"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_qrucw"]
+particle_flag_disable_z = true
+spread = 180.0
+initial_velocity_min = 20.0
+initial_velocity_max = 40.0
+gravity = Vector3(0, 0, 0)
+scale_min = 8.0
+scale_max = 10.0
+
+[node name="MouseParticulas" type="GPUParticles2D"]
+process_material = SubResource("ParticleProcessMaterial_qrucw")
+script = ExtResource("1_qrucw")

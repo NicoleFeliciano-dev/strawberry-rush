@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://brhwntomxifop"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_adwbv"]
+size = Vector2(16, 16)
+
+[node name="CollisionBlock" type="StaticBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_adwbv")
+debug_color = Color(0.6990537, 0.359561, 0.85563356, 0.41960785)

@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://b0d22a7igxo1p"]
+
+[ext_resource type="AudioStream" uid="uid://dr3pviw8bjisl" path="res://audios/freesound_community-8bit-music-for-game-68698.mp3" id="1_w6vud"]
+
+[node name="AudioGlobal" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_w6vud")
+volume_db = 5.0
+autoplay = true
+parameters/looping = true

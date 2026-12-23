@@ -1,0 +1,74 @@
+[gd_scene load_steps=9 format=3 uid="uid://dqe6ukdf5mr7k"]
+
+[ext_resource type="Script" uid="uid://c3graepggb2c4" path="res://scripts/tela_final.gd" id="1_dqpfq"]
+[ext_resource type="PackedScene" uid="uid://c78bx3kg4xtqc" path="res://scenes/background.tscn" id="2_xwrri"]
+[ext_resource type="PackedScene" uid="uid://ddeyx6vaqvgo6" path="res://scenes/transition_rect.tscn" id="3_4niyf"]
+[ext_resource type="FontFile" uid="uid://igbrlfn70ehl" path="res://fonts/PressStart2P-Regular.ttf" id="3_qblif"]
+[ext_resource type="Texture2D" uid="uid://m1qqrb8yqeid" path="res://sprites/gato-titulo.png" id="5_e1n2v"]
+[ext_resource type="AudioStream" uid="uid://c5dmlf8ja2wb6" path="res://audios/ganhou.wav" id="6_qblif"]
+
+[sub_resource type="Theme" id="Theme_dqpfq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ak3p8"]
+font = ExtResource("3_qblif")
+font_size = 100
+font_color = Color(0.5411765, 0, 0.38039216, 1)
+
+[node name="TelaFinal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dqpfq")
+
+[node name="Background" parent="." instance=ExtResource("2_xwrri")]
+layout_mode = 1
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = 200.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_dqpfq")
+theme_override_colors/font_color = Color(0.88431424, 3.200695e-06, 1.1551381e-06, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.75686276)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 100
+text = "Parabéns!"
+label_settings = SubResource("LabelSettings_ak3p8")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+modulate = Color(0, 0, 0, 0.37254903)
+layout_mode = 0
+offset_left = 184.0
+offset_top = -40.0
+offset_right = 1464.0
+offset_bottom = 1240.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_e1n2v")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+offset_left = 208.0
+offset_top = -16.0
+offset_right = 1488.0
+offset_bottom = 1264.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_e1n2v")
+
+[node name="TransitionRect" parent="." instance=ExtResource("3_4niyf")]
+visible = false
+layout_mode = 1
+
+[node name="GanhouAudio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("6_qblif")

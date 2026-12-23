@@ -1,0 +1,75 @@
+[gd_scene load_steps=15 format=3 uid="uid://dwtjox56l4gfr"]
+
+[ext_resource type="Script" uid="uid://ckchpj6bveb4" path="res://scripts/moeda.gd" id="1_3tcyl"]
+[ext_resource type="Texture2D" uid="uid://cu5p2fibh8arl" path="res://sprites/fruta/pixil-frame-6.png" id="2_hgoqx"]
+[ext_resource type="Texture2D" uid="uid://dc4nrwayffi8g" path="res://sprites/fruta/pixil-frame-7.png" id="3_urlmb"]
+[ext_resource type="Texture2D" uid="uid://ddwmtxt1bobsy" path="res://sprites/fruta/pixil-frame-8.png" id="4_lsehd"]
+[ext_resource type="Texture2D" uid="uid://i1f11w3xh0w7" path="res://sprites/fruta/pixil-frame-9.png" id="5_honqh"]
+[ext_resource type="Texture2D" uid="uid://cv57i84tx5jda" path="res://sprites/fruta/pixil-frame-10.png" id="6_qlmi0"]
+[ext_resource type="Texture2D" uid="uid://vdwc1jjknyea" path="res://sprites/fruta/pixil-frame-0.png" id="7_pl3ek"]
+[ext_resource type="Texture2D" uid="uid://c1gnnkrcvpbmv" path="res://sprites/fruta/pixil-frame-1.png" id="8_bs86c"]
+[ext_resource type="Texture2D" uid="uid://danm7ld4dqeo7" path="res://sprites/fruta/pixil-frame-2.png" id="9_wsmta"]
+[ext_resource type="Texture2D" uid="uid://b2w65n68judr5" path="res://sprites/fruta/pixil-frame-3.png" id="10_k3h53"]
+[ext_resource type="Texture2D" uid="uid://q7qlnoke7u1h" path="res://sprites/fruta/pixil-frame-4.png" id="11_85bxs"]
+[ext_resource type="Texture2D" uid="uid://dnt6nvxh18xqp" path="res://sprites/fruta/pixil-frame-5.png" id="12_7bv22"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_d5nlw"]
+radius = 16.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kkd7f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_hgoqx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_urlmb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_lsehd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_honqh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_qlmi0")
+}],
+"loop": false,
+"name": &"comido",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_pl3ek")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_bs86c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_wsmta")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_k3h53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_85bxs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_7bv22")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Moeda" type="Area2D" groups=["moeda"]]
+script = ExtResource("1_3tcyl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+shape = SubResource("CircleShape2D_d5nlw")
+debug_color = Color(0.61310536, 0.5371783, 0.07266595, 0.41960785)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_kkd7f")

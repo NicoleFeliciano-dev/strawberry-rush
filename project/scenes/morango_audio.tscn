@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bf7dbpsg3mrxf"]
+
+[ext_resource type="AudioStream" uid="uid://btu4uo1kj0kom" path="res://audios/pegando-morango.wav" id="1_gxgg7"]
+
+[node name="MorangoAudio" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_gxgg7")

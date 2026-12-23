@@ -1,0 +1,73 @@
+[gd_scene load_steps=9 format=3 uid="uid://dwi1dqkdfstdw"]
+
+[ext_resource type="Script" uid="uid://d35u7o6bc8yf5" path="res://scripts/tela_inicial.gd" id="1_hkbxb"]
+[ext_resource type="PackedScene" uid="uid://c78bx3kg4xtqc" path="res://scenes/background.tscn" id="2_hvj2l"]
+[ext_resource type="PackedScene" uid="uid://k6day78uroxe" path="res://scenes/mouse_particulas.tscn" id="2_xo13d"]
+[ext_resource type="FontFile" uid="uid://igbrlfn70ehl" path="res://fonts/PressStart2P-Regular.ttf" id="3_mxryr"]
+[ext_resource type="PackedScene" uid="uid://ddeyx6vaqvgo6" path="res://scenes/transition_rect.tscn" id="5_whubj"]
+[ext_resource type="Texture2D" uid="uid://m1qqrb8yqeid" path="res://sprites/gato-titulo.png" id="6_87508"]
+[ext_resource type="Texture2D" uid="uid://c3ly0acp5m4uf" path="res://sprites/titulo.png" id="7_8cyla"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_whubj"]
+font = ExtResource("3_mxryr")
+font_size = 10
+font_color = Color(0.5411765, 0, 0.38039216, 1)
+
+[node name="TelaInicial" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hkbxb")
+
+[node name="Background" parent="." instance=ExtResource("2_hvj2l")]
+layout_mode = 1
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 461.0
+offset_top = 426.0
+offset_right = 1037.0
+offset_bottom = 449.0
+text = "Clique na tecla 'Enter' para começar"
+label_settings = SubResource("LabelSettings_whubj")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+modulate = Color(0, 0, 0, 0.37254903)
+layout_mode = 0
+offset_left = -64.0
+offset_top = 39.0
+offset_right = 1216.0
+offset_bottom = 1319.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("6_87508")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -24.0
+offset_top = 33.0
+offset_right = 1256.0
+offset_bottom = 1313.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("6_87508")
+
+[node name="TextureRect3" type="TextureRect" parent="."]
+self_modulate = Color(0.73333335, 0.7529412, 0.69411767, 1)
+layout_mode = 0
+offset_left = 493.0
+offset_top = 98.0
+offset_right = 1773.0
+offset_bottom = 1378.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("7_8cyla")
+
+[node name="MouseParticulas" parent="." instance=ExtResource("2_xo13d")]
+position = Vector2(-159, 419)
+
+[node name="TransitionRect" parent="." instance=ExtResource("5_whubj")]
+visible = false
+layout_mode = 1

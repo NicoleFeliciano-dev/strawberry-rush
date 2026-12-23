@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://c78bx3kg4xtqc"]
+
+[ext_resource type="Shader" uid="uid://cn24fiyp3uxav" path="res://new_shader.gdshader" id="1_bkp1e"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_o5a4c"]
+shader = ExtResource("1_bkp1e")
+shader_parameter/cor1 = Color(1, 0.8, 1, 1)
+shader_parameter/cor2 = Color(1, 0.5, 0.9, 1)
+shader_parameter/tamanho = 64.0
+shader_parameter/velocidade = Vector2(0.2, 0.2)
+
+[node name="Background" type="ColorRect"]
+material = SubResource("ShaderMaterial_o5a4c")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

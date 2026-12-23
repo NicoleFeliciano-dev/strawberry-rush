@@ -1,0 +1,16 @@
+# Godot
+project/.godot/
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
